@@ -1,0 +1,20 @@
+﻿{
+  "dataset_id": "savasy/ttc4900",
+  "revision": "236e17b0c497ceb5437c175cb1ffaae201bfb287",
+  "expected_records": 4900,
+  "expected_classes": 7,
+  "expected_records_per_class": 700,
+  "seed": 42,
+  "test_ratio": 0.20,
+  "cross_validation_folds": 3,
+  "sha256": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
+  "labels": {
+    "0": "Siyaset",
+    "1": "Dünya",
+    "2": "Ekonomi",
+    "3": "Kültür",
+    "4": "Sağlık",
+    "5": "Spor",
+    "6": "Teknoloji"
+  }
+}

@@ -1,0 +1,76 @@
+{
+  "dataset_id": "savasy/ttc4900",
+  "revision": "236e17b0c497ceb5437c175cb1ffaae201bfb287",
+  "source_sha256": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
+  "seed": 42,
+  "spark_version": "3.5.3",
+  "spark_master": "local[4]",
+  "initial_records": 4900,
+  "valid_records": 4900,
+  "invalid_records": 0,
+  "conflicting_text_groups": 1,
+  "conflicting_rows_removed": 2,
+  "duplicate_rows_removed": 360,
+  "clean_records": 4538,
+  "train_records": 3632,
+  "test_records": 906,
+  "train_test_overlap": 0,
+  "label_mapping": {
+    "0": "Siyaset",
+    "1": "Dünya",
+    "2": "Ekonomi",
+    "3": "Kültür",
+    "4": "Sağlık",
+    "5": "Spor",
+    "6": "Teknoloji"
+  },
+  "raw_distribution": {
+    "0": 700,
+    "1": 700,
+    "2": 700,
+    "3": 700,
+    "4": 700,
+    "5": 700,
+    "6": 700
+  },
+  "clean_distribution": {
+    "0": 690,
+    "1": 677,
+    "2": 690,
+    "3": 566,
+    "4": 632,
+    "5": 636,
+    "6": 647
+  },
+  "train_distribution": {
+    "0": 552,
+    "1": 542,
+    "2": 552,
+    "3": 453,
+    "4": 506,
+    "5": 509,
+    "6": 518
+  },
+  "test_distribution": {
+    "0": 138,
+    "1": 135,
+    "2": 138,
+    "3": 113,
+    "4": 126,
+    "5": 127,
+    "6": 129
+  },
+  "cross_validation_folds": 3,
+  "word_count_statistics": {
+    "count": "4538",
+    "mean": "269.55222565006613",
+    "stddev": "212.55689542757983",
+    "min": "8",
+    "25%": "124",
+    "50%": "207",
+    "75%": "353",
+    "max": "2711"
+  },
+  "train_sha256": "f74d21ab9bba9d216a2b671f037aee9669037a3ff4e4cadad38602fa40ca8bb3",
+  "test_sha256": "f7e86043a1f9ac8d6ece75120d7b38c5b260e68a074961291a876abcbbc0261d"
+}
