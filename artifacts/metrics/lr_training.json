@@ -1,0 +1,21 @@
+{
+  "family": "multinomial",
+  "regParam": 0.001,
+  "elasticNetParam": 0.0,
+  "maxIter": 60,
+  "selection_metric": "weighted_f1",
+  "num_folds": 3,
+  "cv_score": 0.8675632177003422,
+  "search": {
+    "seconds": 142.92864009999903,
+    "baseline_process_tree_rss_mib": 1205.47265625,
+    "peak_process_tree_rss_mib": 1512.8984375,
+    "peak_rss_increase_mib": 307.42578125
+  },
+  "final_fit": {
+    "seconds": 6.058782300002349,
+    "baseline_process_tree_rss_mib": 1486.42578125,
+    "peak_process_tree_rss_mib": 1494.6484375,
+    "peak_rss_increase_mib": 8.22265625
+  }
+}

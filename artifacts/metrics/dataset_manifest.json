@@ -3,7 +3,7 @@
   "revision": "236e17b0c497ceb5437c175cb1ffaae201bfb287",
   "source_sha256": "a58925b89509467ff8b0b12a75c02d72db2405bda1a5195721a671db95330ded",
   "seed": 42,
-  "spark_version": "3.5.3",
+  "spark_version": "3.5.5",
   "spark_master": "local[4]",
   "initial_records": 4900,
   "valid_records": 4900,

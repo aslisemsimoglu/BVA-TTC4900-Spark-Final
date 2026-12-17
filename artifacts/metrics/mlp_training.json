@@ -1,0 +1,36 @@
+{
+  "input_features": 4096,
+  "output_classes": 7,
+  "selected_config": {
+    "name": "MLP-A",
+    "layers": [
+      128
+    ],
+    "dropout": 0.2,
+    "batch": 32,
+    "learning_rate": 0.001
+  },
+  "selected_epochs": 14,
+  "max_search_epochs": 40,
+  "early_stopping_patience": 5,
+  "optimizer": "Adam",
+  "hidden_activation": "ReLU",
+  "output_activation": "Softmax",
+  "loss": "SparseCategoricalCrossentropy",
+  "parameter_count": 525319,
+  "inner_train_records": 2420,
+  "validation_records": 1212,
+  "validation_feature_preparation": {
+    "seconds": 2.6869425999975647,
+    "baseline_process_tree_rss_mib": 1481.97265625,
+    "peak_process_tree_rss_mib": 1527.25,
+    "peak_rss_increase_mib": 45.27734375
+  },
+  "validation_search_total_fit_seconds": 21.518948099990666,
+  "final_fit": {
+    "seconds": 11.993442200000572,
+    "baseline_process_tree_rss_mib": 1517.22265625,
+    "peak_process_tree_rss_mib": 1674.05078125,
+    "peak_rss_increase_mib": 156.828125
+  }
+}

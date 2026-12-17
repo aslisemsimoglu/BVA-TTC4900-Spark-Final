@@ -1,0 +1,10 @@
+{
+  "tokenizer": "RegexTokenizer",
+  "regex": "[^\\p{L}]+",
+  "min_token_length": 2,
+  "stopwords_source": "PySpark StopWordsRemover Turkish",
+  "stopword_count": 53,
+  "hashing_num_features": 4096,
+  "idf_min_doc_freq": 2,
+  "normalizer_p": 2
+}

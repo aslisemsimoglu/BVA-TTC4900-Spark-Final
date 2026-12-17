@@ -1,0 +1,12 @@
+{
+  "both_correct": 766,
+  "lr_only_correct": 18,
+  "mlp_only_correct": 31,
+  "both_wrong": 91,
+  "accuracy_difference_lr_minus_mlp": -0.014348785871964753,
+  "mcnemar_exact_two_sided_p": 0.08543313315739454,
+  "paired_bootstrap_95_percent_ci": [
+    -0.029801324503311258,
+    2.7593818984396883e-05
+  ]
+}

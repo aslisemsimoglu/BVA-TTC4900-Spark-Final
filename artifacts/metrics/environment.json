@@ -1,0 +1,16 @@
+{
+  "platform": "Windows-10-10.0.26300-SP0",
+  "python": "3.11.18",
+  "cpu": "Intel64 Family 6 Model 154 Stepping 3, GenuineIntel",
+  "logical_cores": 16,
+  "ram_gib": 15.71,
+  "spark": "3.5.5",
+  "pyspark": "3.5.3",
+  "spark_master": "local[4]",
+  "spark_shuffle_partitions": 8,
+  "spark_driver_memory_config": "1g (default)",
+  "tensorflow": "2.18.0",
+  "keras": "3.8.0",
+  "tensorflow_device": "CPU",
+  "seed": 42
+}

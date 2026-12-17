@@ -1,0 +1,11 @@
+﻿Model,Gerçek,Tahmin,Hata sayısı
+Spark Multinomial LR,Teknoloji,Ekonomi,10
+Spark Multinomial LR,Dünya,Ekonomi,9
+Spark Multinomial LR,Dünya,Teknoloji,8
+Spark Multinomial LR,Siyaset,Dünya,6
+Spark Multinomial LR,Ekonomi,Dünya,6
+Keras MLP,Teknoloji,Ekonomi,8
+Keras MLP,Siyaset,Ekonomi,6
+Keras MLP,Teknoloji,Sağlık,6
+Keras MLP,Dünya,Ekonomi,6
+Keras MLP,Dünya,Kültür,5
